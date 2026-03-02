@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduDemo - Learn from the Best</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo">EduDemo</div>
+      <nav class="nav-links desktop-only">
+        <a href="#courses">Courses</a>
+        <a href="#categories">Categories</a>
+        <a href="#mentors">Mentors</a>
+        <a href="#plans">Plans</a>
+      </nav>
+    </div>
+    <div class="nav-right desktop-only">
+      <button class="btn ghost">Log in</button>
+      <button class="btn primary">Join for free</button>
+    </div>
+    <button class="nav-toggle mobile-only" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <nav class="nav-drawer mobile-only" id="mobileNav">
+    <a href="#courses">Courses</a>
+    <a href="#categories">Categories</a>
+    <a href="#mentors">Mentors</a>
+    <a href="#plans">Plans</a>
+    <div class="nav-drawer-actions">
+      <button class="btn ghost full">Log in</button>
+      <button class="btn primary full">Join for free</button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Demo learning platform</p>
+        <h1>Crack your next exam with live classes & practice</h1>
+        <p class="subtitle">
+          Structured courses, top educators, and practice sessions – all in one place.
+          This is a demo site inspired by Unacademy.
+        </p>
+        <form class="search-bar" onsubmit="return false;">
+          <input type="text" placeholder="Search for courses, exams, languages..." />
+          <button class="btn primary">Search</button>
+        </form>
+        <div class="hero-metrics">
+          <div>
+            <span class="metric-main">500+</span>
+            <span class="metric-label">Demo courses</span>
+          </div>
+          <div>
+            <span class="metric-main">120+</span>
+            <span class="metric-label">Expert mentors</span>
+          </div>
+          <div>
+            <span class="metric-main">4.8</span>
+            <span class="metric-label">Average rating</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-illustration">
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <div class="avatar">AK</div>
+            <div>
+              <p class="hero-card-title">Live class starting</p>
+              <p class="hero-card-subtitle">Physics • 7:30 PM</p>
+            </div>
+          </div>
+          <div class="hero-card-body">
+            <p>Join interactive live sessions, ask doubts, and get personalized feedback in real time.</p>
+          </div>
+          <button class="btn primary full">View live classes</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+      <div class="section-header">
+        <h2>Choose your goal</h2>
+        <p>Exam-focused categories to keep your preparation structured.</p>
+      </div>
+      <div class="grid category-grid">
+        <article class="card category-card">
+          <h3>Engineering & JEE</h3>
+          <p>Concept-building, PYQs, mock tests & revision batches.</p>
+          <span class="pill">40+ courses</span>
+        </article>
+        <article class="card category-card">
+          <h3>Medical & NEET</h3>
+          <p>Clear your basics with in-depth explanations & quizzes.</p>
+          <span class="pill">35+ courses</span>
+        </article>
+        <article class="card category-card">
+          <h3>UPSC & Govt Exams</h3>
+          <p>Complete syllabus coverage by top educators.</p>
+          <span class="pill">25+ courses</span>
+        </article>
+        <article class="card category-card">
+          <h3>School & Boards</h3>
+          <p>Class 6–12 live & recorded classes with notes.</p>
+          <span class="pill">60+ courses</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- POPULAR COURSES -->
+    <section class="section" id="courses">
+      <div class="section-header">
+        <h2>Popular demo courses</h2>
+        <p>Just sample cards to showcase a course listing layout.</p>
+      </div>
+      <div class="grid course-grid">
+        <article class="card course-card">
+          <div class="course-tag">Live + Recorded</div>
+          <h3>Complete Physics for JEE Mains 2026</h3>
+          <p class="course-mentor">by Ankit Sharma</p>
+          <p class="course-meta">120+ lessons • Hindi & English • Notes included</p>
+          <div class="course-footer">
+            <span class="rating">4.9 ★</span>
+            <button class="btn ghost small">View details</button>
+          </div>
+        </article>
+        <article class="card course-card">
+          <div class="course-tag green">Practice</div>
+          <h3>NEET Biology Question Bank</h3>
+          <p class="course-mentor">by Dr. Riya Kapoor</p>
+          <p class="course-meta">3K+ questions • Chapter-wise tests</p>
+          <div class="course-footer">
+            <span class="rating">4.7 ★</span>
+            <button class="btn ghost small">View details</button>
+          </div>
+        </article>
+        <article class="card course-card">
+          <div class="course-tag purple">Foundation</div>
+          <h3>Maths Mastery for Class 10</h3>
+          <p class="course-mentor">by Prateek Singh</p>
+          <p class="course-meta">60+ live sessions • Doubt-solving</p>
+          <div class="course-footer">
+            <span class="rating">4.8 ★</span>
+            <button class="btn ghost small">View details</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MENTORS -->
+    <section class="section" id="mentors">
+      <div class="section-header">
+        <h2>Learn from top mentors</h2>
+        <p>Profiles inspired by large learning platforms, content here is only demo.</p>
+      </div>
+      <div class="grid mentor-grid">
+        <article class="card mentor-card">
+          <div class="avatar large">AS</div>
+          <h3>Ankita Singh</h3>
+          <p class="mentor-subtitle">Physics • 8+ yrs experience</p>
+          <p>Known for conceptual clarity, real-life examples and high-quality notes.</p>
+        </article>
+        <article class="card mentor-card">
+          <div class="avatar large">VK</div>
+          <h3>Varun Kumar</h3>
+          <p class="mentor-subtitle">UPSC GS • 10+ yrs experience</p>
+          <p>Focus on answer-writing, current affairs and exam strategy.</p>
+        </article>
+        <article class="card mentor-card">
+          <div class="avatar large">RK</div>
+          <h3>Riya Kapoor</h3>
+          <p class="mentor-subtitle">Biology • 6+ yrs experience</p>
+          <p>MNEMONIC-based teaching with crisp diagrams and previous year analysis.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- LEARNING FEATURES -->
+    <section class="section section-alt">
+      <div class="section-header">
+        <h2>Everything you need to prepare better</h2>
+        <p>Showcase of platform features, not a real product.</p>
+      </div>
+      <div class="grid feature-grid">
+        <article class="feature-item">
+          <h3>Live classes & recordings</h3>
+          <p>Join live or learn at your own pace with high-quality recorded sessions.</p>
+        </article>
+        <article class="feature-item">
+          <h3>Doubt solving</h3>
+          <p>Ask questions during class or via chat. Get them answered quickly.</p>
+        </article>
+        <article class="feature-item">
+          <h3>Mock tests & analytics</h3>
+          <p>Attempt mock tests and track your progress with simple dashboards.</p>
+        </article>
+        <article class="feature-item">
+          <h3>Study material</h3>
+          <p>Download notes, practice PDFs and exam-oriented summaries.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section class="section" id="plans">
+      <div class="section-header">
+        <h2>Simple demo plans</h2>
+        <p>Static pricing section to mirror a subscription-style layout.</p>
+      </div>
+      <div class="grid plan-grid">
+        <article class="card plan-card">
+          <h3>Free</h3>
+          <p class="plan-price">₹0</p>
+          <ul class="plan-list">
+            <li>Limited live classes</li>
+            <li>Selected recorded sessions</li>
+            <li>Basic practice questions</li>
+          </ul>
+          <button class="btn ghost full">Start free</button>
+        </article>
+        <article class="card plan-card plan-card-featured">
+          <div class="pill pill-soft">Most popular</div>
+          <h3>Plus (Demo)</h3>
+          <p class="plan-price">₹999 / month</p>
+          <ul class="plan-list">
+            <li>All live & recorded classes</li>
+            <li>Mock tests & analytics</li>
+            <li>Doubt solving & notes</li>
+          </ul>
+          <button class="btn primary full">Get Plus</button>
+        </article>
+        <article class="card plan-card">
+          <h3>Iconic (Demo)</h3>
+          <p class="plan-price">₹1499 / month</p>
+          <ul class="plan-list">
+            <li>Everything in Plus</li>
+            <li>1:1 mentorship (demo)</li>
+            <li>Personalized study plan</li>
+          </ul>
+          <button class="btn ghost full">Explore</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- APP SECTION -->
+    <section class="section app-section section-alt">
+      <div class="app-text">
+        <h2>Learn on any device</h2>
+        <p>
+          This layout is fully responsive. Resize your browser or open on your phone
+          to see the mobile experience.
+        </p>
+        <div class="app-badges">
+          <button class="store-badge">Get it on Play Store</button>
+          <button class="store-badge">Download on App Store</button>
+        </div>
+      </div>
+      <div class="app-mock">
+        <div class="phone-frame">
+          <div class="phone-header">EduDemo</div>
+          <div class="phone-body">
+            <div class="phone-card">
+              <p class="phone-title">Today's revision</p>
+              <p class="phone-subtitle">Mock test • 30 min</p>
+            </div>
+            <div class="phone-card">
+              <p class="phone-title">Live class at 7:30 PM</p>
+              <p class="phone-subtitle">JEE Physics • Mechanics</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section">
+      <div class="section-header">
+        <h2>Frequently asked (demo) questions</h2>
+        <p>This is sample content; replace with your actual FAQs.</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Is this a real learning platform?</summary>
+          <p>No, this is only a front-end demo inspired by platforms like Unacademy.</p>
+        </details>
+        <details>
+          <summary>Can I connect it to a backend later?</summary>
+          <p>Yes. You can turn this into a full app by wiring APIs for auth, payments, and classes.</p>
+        </details>
+        <details>
+          <summary>Is the design mobile friendly?</summary>
+          <p>Yes. The layout uses responsive CSS so it works on phones, tablets and desktops.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div>
+        <div class="logo">EduDemo</div>
+        <p class="footer-text">
+          A simple responsive demo built with plain HTML, CSS & JS.
+        </p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <p class="footer-heading">Explore</p>
+          <a href="#courses">Courses</a>
+          <a href="#categories">Categories</a>
+          <a href="#plans">Plans</a>
+        </div>
+        <div>
+          <p class="footer-heading">Company</p>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div>
+          <p class="footer-heading">Support</p>
+          <a href="#">Help center</a>
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 EduDemo. For demo use only.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
